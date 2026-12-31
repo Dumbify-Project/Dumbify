@@ -1,0 +1,6 @@
+sh_binary {
+    name: "dumbify-hosts",
+    src: "dumbify-hosts.sh",
+    init_rc: ["dumbify-hosts.rc"],
+    product_specific: true,
+}

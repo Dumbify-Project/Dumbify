@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- What these apps may do before anyone has touched the phone. fixed="false" means the owner can take each one away.
+     The launcher is deliberately not given contacts, calendar, calls or texts: it asks for those when they are needed. -->
+<exceptions>
+    <exception package="org.dumbify.launcher">
+        <permission name="android.permission.POST_NOTIFICATIONS" fixed="false" />
+    </exception>
+    <!-- Our clock: it has to be able to ring, even when the phone is switched off. -->
+    <exception package="org.dumbify.clock">
+        <permission name="android.permission.POST_NOTIFICATIONS" fixed="false" />
+        <permission name="org.codeaurora.permission.POWER_OFF_ALARM" fixed="false" />
+    </exception>
+    <!-- Our calendar: showing the calendar, and reminding of what is in it, is all it does. -->
+    <exception package="org.dumbify.calendar">
+        <permission name="android.permission.READ_CALENDAR" fixed="false" />
+        <permission name="android.permission.WRITE_CALENDAR" fixed="false" />
+        <permission name="android.permission.POST_NOTIFICATIONS" fixed="false" />
+    </exception>
+    <!-- Our contacts: the list, and calling from it. The SIM card's names it asks for when needed. -->
+    <exception package="org.dumbify.contacts">
+        <permission name="android.permission.READ_CONTACTS" fixed="false" />
+        <permission name="android.permission.WRITE_CONTACTS" fixed="false" />
+        <permission name="android.permission.CALL_PHONE" fixed="false" />
+    </exception>
+    <!-- Our gallery. Where a picture was taken is only read to put it into the vault whole. -->
+    <exception package="org.dumbify.gallery">
+        <permission name="android.permission.READ_MEDIA_IMAGES" fixed="false" />
+        <permission name="android.permission.READ_MEDIA_VIDEO" fixed="false" />
+        <permission name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED" fixed="false" />
+        <permission name="android.permission.ACCESS_MEDIA_LOCATION" fixed="false" />
+    </exception>
+    <!-- Our camera. Not asked for: the location. -->
+    <exception package="org.dumbify.camera">
+        <permission name="android.permission.CAMERA" fixed="false" />
+        <permission name="android.permission.RECORD_AUDIO" fixed="false" />
+    </exception>
+    <!-- Our music. The notification is what keeps it playing, and has its buttons. -->
+    <exception package="org.dumbify.music">
+        <permission name="android.permission.READ_MEDIA_AUDIO" fixed="false" />
+        <permission name="android.permission.POST_NOTIFICATIONS" fixed="false" />
+    </exception>
+    <!-- Our reminders: saying so in time is all they are for. -->
+    <exception package="org.dumbify.reminders">
+        <permission name="android.permission.POST_NOTIFICATIONS" fixed="false" />
+    </exception>
+</exceptions>

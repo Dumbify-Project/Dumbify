@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="camera">Camera</string>
+    <string name="photo">Photo</string>
+    <string name="video">Video</string>
+    <string name="take">Take a photo</string>
+    <string name="record">Record a video</string>
+    <string name="stop">Stop recording</string>
+    <string name="flip">Other camera</string>
+    <string name="last">Last photo</string>
+    <string name="flash_auto">Flash when needed</string>
+    <string name="flash_on">Flash always</string>
+    <string name="flash_off">Flash off</string>
+    <string name="light_on">Light on</string>
+    <string name="light_off">Light off</string>
+    <string name="timer_off">Self-timer off</string>
+    <string name="timer_on">Self-timer: %1$s seconds</string>
+    <string name="grid_on">Grid on</string>
+    <string name="grid_off">Grid off</string>
+    <string name="zoom">Zoom %1$s</string>
+    <string name="again">Again</string>
+    <string name="use">Use it</string>
+    <string name="ask">Dumbify needs your permission to use the camera.</string>
+    <string name="allow">Allow</string>
+    <string name="busy">Another app is using the camera.</string>
+    <string name="broken">The camera isn’t answering. Try again.</string>
+    <string name="not_saved">Couldn’t save it. Is the storage full?</string>
+    <string name="no_video">This phone can’t record right now.</string>
+    <string name="silent">No sound: the microphone isn’t allowed.</string>
+</resources>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android refuses to start if an app that came with the phone asks for a right of this kind that isn't written down here.
+     try_layer.py checks that before it installs anything. -->
+<permissions>
+    <privapp-permissions package="org.dumbify.system">
+        <permission name="android.permission.WRITE_SECURE_SETTINGS" />
+        <permission name="android.permission.START_ACTIVITIES_FROM_BACKGROUND" />
+        <permission name="android.permission.READ_WALLPAPER_INTERNAL" />
+        <permission name="android.permission.STATUS_BAR" />
+        <permission name="android.permission.MODIFY_DAY_NIGHT_MODE" />
+    </privapp-permissions>
+    <privapp-permissions package="org.dumbify.launcher">
+        <permission name="android.permission.REQUEST_NOTIFICATION_ASSISTANT_SERVICE" />
+    </privapp-permissions>
+    <privapp-permissions package="org.dumbify.clock">
+        <permission name="android.permission.READ_WALLPAPER_INTERNAL" />
+    </privapp-permissions>
+    <privapp-permissions package="org.dumbify.calculator">
+        <permission name="android.permission.READ_WALLPAPER_INTERNAL" />
+    </privapp-permissions>
+    <privapp-permissions package="org.dumbify.calendar">
+        <permission name="android.permission.READ_WALLPAPER_INTERNAL" />
+    </privapp-permissions>
+    <privapp-permissions package="org.dumbify.contacts">
+        <permission name="android.permission.READ_WALLPAPER_INTERNAL" />
+    </privapp-permissions>
+    <privapp-permissions package="org.dumbify.gallery">
+        <permission name="android.permission.READ_WALLPAPER_INTERNAL" />
+    </privapp-permissions>
+    <privapp-permissions package="org.dumbify.camera">
+        <permission name="android.permission.READ_WALLPAPER_INTERNAL" />
+    </privapp-permissions>
+    <privapp-permissions package="org.dumbify.files">
+        <permission name="android.permission.READ_WALLPAPER_INTERNAL" />
+    </privapp-permissions>
+    <privapp-permissions package="org.dumbify.music">
+        <permission name="android.permission.READ_WALLPAPER_INTERNAL" />
+    </privapp-permissions>
+    <privapp-permissions package="org.dumbify.notes">
+        <permission name="android.permission.READ_WALLPAPER_INTERNAL" />
+    </privapp-permissions>
+    <privapp-permissions package="org.dumbify.reminders">
+        <permission name="android.permission.READ_WALLPAPER_INTERNAL" />
+    </privapp-permissions>
+    <privapp-permissions package="org.dumbify.torrents">
+        <permission name="android.permission.READ_WALLPAPER_INTERNAL" />
+    </privapp-permissions>
+    <privapp-permissions package="org.dumbify.store">
+        <permission name="android.permission.READ_WALLPAPER_INTERNAL" />
+        <permission name="android.permission.INSTALL_PACKAGES" />
+        <permission name="android.permission.DELETE_PACKAGES" />
+    </privapp-permissions>
+</permissions>

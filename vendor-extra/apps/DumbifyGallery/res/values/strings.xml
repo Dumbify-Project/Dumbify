@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gallery">Gallery</string>
+    <string name="photos">Photos</string>
+    <string name="albums">Albums</string>
+    <string name="trash">Trash</string>
+    <string name="choose">Choose one</string>
+    <string name="none">No photos yet</string>
+    <string name="trash_empty">Trash is empty</string>
+    <string name="trash_text">What is here is gone for good 30 days after you deleted it.</string>
+    <string name="ask">Dumbify needs your permission to show your photos.</string>
+    <string name="allow">Allow</string>
+    <string name="other">Other</string>
+    <string name="photo">Photo</string>
+    <string name="video">Video</string>
+    <string name="said">%1$s, %2$s</string>
+
+    <string name="share">Share</string>
+    <string name="delete">Delete</string>
+    <string name="restore">Restore</string>
+    <string name="for_good">Delete for good</string>
+    <string name="cancel">Cancel</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="position">Position in the video</string>
+    <string name="cant_play">Can’t play this video.</string>
+    <string name="cant_show">Can’t show this.</string>
+    <string name="not_done">That didn’t work. Try again.</string>
+    <string name="settings">Settings</string>
+    <string name="vault">Vault</string>
+    <string name="hide">Hide</string>
+    <string name="take_out">Take out</string>
+    <string name="erase">Erase</string>
+    <string name="vault_open">Open the vault</string>
+    <string name="vault_shown">Show it in the Gallery</string>
+    <string name="vault_shown_on">A vault button next to the title</string>
+    <string name="vault_shown_off">Hidden. You can still open it here</string>
+    <string name="vault_erase">Erase the vault</string>
+    <string name="vault_erase_text">If you forgot the PIN, or want to start over</string>
+    <string name="vault_erase_sure">Erase the PIN and everything in the vault? This can’t be undone.</string>
+    <string name="vault_text">Photos and videos in the vault are encrypted, and leave the rest of the Gallery and every other app. Only your PIN opens it. Nobody can recover a forgotten PIN, and the vault isn’t in backups: resetting the phone or erasing this app erases it too.</string>
+    <string name="vault_empty">Nothing in here yet. In the Gallery, hold a photo, then tap Hide.</string>
+    <string name="pin_set">Set a PIN</string>
+    <string name="pin_set_text">Then hold a photo and tap Hide</string>
+    <string name="pin_change">Change the PIN</string>
+    <string name="pin_new">Choose a PIN</string>
+    <string name="pin_new_text">4 to 16 digits. Six or more is safer. If you forget it, what is in the vault is gone.</string>
+    <string name="pin_again">Once more</string>
+    <string name="pin_differ">Those weren’t the same. Start again.</string>
+    <string name="pin_enter">Enter the vault’s PIN</string>
+    <string name="pin_old">Enter the PIN you have now</string>
+    <string name="pin_other">Choose a new PIN</string>
+    <string name="pin_wrong">Wrong PIN</string>
+    <string name="pin_wait">Too many wrong PINs. Try again in %1$s</string>
+    <string name="hiding">Hiding %1$s of %2$s…</string>
+    <string name="showing">Taking out %1$s of %2$s…</string>
+    <string name="not_hidden">%1$s couldn’t be hidden, and stayed where it was.</string>
+    <string name="not_shown">%1$s couldn’t be taken out, and stayed in the vault.</string>
+    <plurals name="in_vault">
+        <item quantity="one">%1$s hidden</item>
+        <item quantity="other">%1$s hidden</item>
+    </plurals>
+    <plurals name="chosen">
+        <item quantity="one">%1$s chosen</item>
+        <item quantity="other">%1$s chosen</item>
+    </plurals>
+    <plurals name="to_trash">
+        <item quantity="one">Move %1$s to Trash?</item>
+        <item quantity="other">Move %1$s to Trash?</item>
+    </plurals>
+    <plurals name="gone_for_good">
+        <item quantity="one">Delete %1$s for good? This can’t be undone.</item>
+        <item quantity="other">Delete %1$s for good? This can’t be undone.</item>
+    </plurals>
+</resources>

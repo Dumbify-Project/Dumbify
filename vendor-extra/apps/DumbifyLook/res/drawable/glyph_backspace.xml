@@ -1,0 +1,5 @@
+<!-- Made from icons/backspace.svg by icons/make.py. Change that one. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FFFFFFFF" android:fillAlpha=".2" android:strokeColor="#FFFFFFFF" android:strokeWidth="1.75" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M8.7 5.4h9.7a2.4 2.4 0 0 1 2.4 2.4v8.4a2.4 2.4 0 0 1-2.4 2.4H8.7a2 2 0 0 1-1.5-.7l-4.4-5a1.4 1.4 0 0 1 0-1.8l4.4-5a2 2 0 0 1 1.5-.7z" />
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="1.75" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M11.6 9.6l4.8 4.8M16.4 9.6l-4.8 4.8" />
+</vector>

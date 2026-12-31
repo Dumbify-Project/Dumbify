@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- What Dumbify OS adds to a LineageOS 24.0 source tree. scripts/build/build.sh copies this to .repo/local_manifests/.
+     LineageOS's own `breakfast lemonade` fetches the phone's device and kernel sources. -->
+<manifest>
+    <!-- Camera, modem and graphics files that belong to OnePlus and Qualcomm. Fetched, never kept in our repo. -->
+    <project name="TheMuppets/proprietary_vendor_oneplus_lemonade" path="vendor/oneplus/lemonade" remote="github" revision="lineage-24.0" clone-depth="1" />
+    <project name="TheMuppets/proprietary_vendor_oneplus_sm8350-common" path="vendor/oneplus/sm8350-common" remote="github" revision="lineage-24.0" clone-depth="1" />
+
+    <!-- The Dumbify layer is vendor-extra/ in this repo, and build.sh copies it to vendor/extra. To fetch it here
+         instead:
+    <project name="Dumbify-Project/Dumbify" path="dumbify" remote="github" revision="main" />
+    -->
+</manifest>

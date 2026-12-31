@@ -1,0 +1,5 @@
+<!-- Made from icons/reminder.svg by icons/make.py. Change that one. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FFFFFFFF" android:fillAlpha=".2" android:strokeColor="#FFFFFFFF" android:strokeWidth="1.75" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M3.2 12.8a8 8 0 1 0 16 0a8 8 0 1 0 -16 0z" />
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="1.75" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M7.800 13l2.500 2.500 8.900-9.700" />
+</vector>

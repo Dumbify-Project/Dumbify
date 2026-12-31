@@ -1,0 +1,10 @@
+// What every Dumbify app is made of: the glass, the switches, the font and the way pages move.
+android_library {
+    name: "DumbifyLook",
+    srcs: [
+        "src/**/*.java",
+        "moving/**/*.java", // the launcher is built with these as well
+    ],
+    resource_dirs: ["res"],
+    sdk_version: "current",
+}

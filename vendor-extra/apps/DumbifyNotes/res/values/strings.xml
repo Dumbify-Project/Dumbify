@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="notes">Notes</string>
+    <string name="note">Note</string>
+    <string name="new_note">New note</string>
+    <string name="search">Search</string>
+    <string name="add">New</string>
+    <string name="write">Write something</string>
+    <string name="none">Nothing here yet. What you write stays on this phone.</string>
+    <string name="none_found">No note says that.</string>
+    <string name="pinned">Pinned</string>
+    <string name="others">Notes</string>
+    <string name="ticked">%1$d of %2$d done</string>
+    <string name="back">Back</string>
+    <string name="more">More</string>
+    <string name="pin">Pin to the top</string>
+    <string name="unpin">Unpin</string>
+    <string name="remind">Remind me</string>
+    <string name="share">Share</string>
+    <string name="copy">Copy</string>
+    <string name="undo">Undo</string>
+    <string name="redo">Redo</string>
+    <string name="to_tick">Checklist</string>
+    <string name="dots">List with dots</string>
+    <string name="trash">Trash</string>
+    <string name="to_trash">Move to Trash</string>
+    <string name="trash_text">Notes stay here for 30 days.</string>
+    <string name="trash_empty">Trash is empty.</string>
+    <string name="empty_trash">Empty Trash</string>
+    <string name="empty_title">Delete all of these?</string>
+    <string name="delete_title">Delete this note?</string>
+    <string name="forever">They can\'t be brought back.</string>
+    <string name="restore">Restore</string>
+    <string name="delete">Delete</string>
+    <string name="keep">Keep</string>
+    <string name="ok">OK</string>
+    <string name="save_files">Save all as files</string>
+    <string name="bring_files">Bring in files</string>
+    <string name="not_saved">The note could not be saved. Is the phone full?</string>
+    <string name="not_written">The file could not be written.</string>
+    <string name="nothing_read">There was no text in that.</string>
+    <plurals name="saved">
+        <item quantity="one">%1$d note is saved in that file.</item>
+        <item quantity="other">%1$d notes are saved in that file.</item>
+    </plurals>
+    <plurals name="brought">
+        <item quantity="one">%1$d note was added.</item>
+        <item quantity="other">%1$d notes were added.</item>
+    </plurals>
+</resources>

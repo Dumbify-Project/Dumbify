@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="music">Music</string>
+    <string name="songs">Songs</string>
+    <string name="albums">Albums</string>
+    <string name="artists">Artists</string>
+    <string name="playlists">Playlists</string>
+    <string name="favorites">Favorites</string>
+    <string name="queue">Queue</string>
+    <string name="now">What is playing</string>
+    <string name="playing">What is playing</string>
+
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="next">Next</string>
+    <string name="back">Previous</string>
+    <string name="shuffle">Shuffle</string>
+    <string name="repeat">Repeat</string>
+    <string name="repeat_all">Repeats everything</string>
+    <string name="repeat_one">Repeats this song</string>
+    <string name="on">On</string>
+    <string name="off">Off</string>
+    <string name="place">Place in the song</string>
+    <string name="on_now">Playing: %1$s, %2$s</string>
+    <string name="next_is">Next: %1$s</string>
+    <string name="trouble">Can\'t play %1$s</string>
+    <string name="nothing">Nothing is playing</string>
+    <string name="not_sound">This file can\'t be played</string>
+
+    <string name="sort">Sort</string>
+    <string name="by_title">By title</string>
+    <string name="by_artist">By artist</string>
+    <string name="by_added">Newest first</string>
+    <string name="search">Search</string>
+    <string name="search_all">Songs, albums, artists</string>
+    <string name="end_search">Close the search</string>
+    <string name="none_found">Nothing by that name.</string>
+    <string name="none">No music on this phone yet. Copy some into the Music folder, from a computer or with Files, and it shows up here.</string>
+    <string name="ask">To play your music, this app has to see the music files on this phone. They stay on it.</string>
+    <string name="allow">Allow</string>
+
+    <string name="more">More</string>
+    <string name="more_about">More for %1$s</string>
+    <string name="play_next">Play next</string>
+    <string name="add_queue">Add to the queue</string>
+    <string name="add_to">Add to a playlist</string>
+    <string name="favorite">Add to Favorites</string>
+    <string name="unfavorite">Remove from Favorites</string>
+    <string name="to_album">Go to the album</string>
+    <string name="to_artist">Go to the artist</string>
+    <string name="share">Share</string>
+    <string name="trash">Move to Trash</string>
+    <string name="take_out">Remove from the queue</string>
+    <string name="take_out_list">Remove from this playlist</string>
+    <string name="equalizer">Equalizer</string>
+    <string name="move_up">Move up</string>
+    <string name="move_down">Move down</string>
+    <string name="go_back">Back</string>
+    <string name="close">Close</string>
+
+    <string name="new_list">New playlist</string>
+    <string name="list_name">Name</string>
+    <string name="save">Save</string>
+    <string name="rename">Rename</string>
+    <string name="delete_list">Delete playlist</string>
+    <string name="delete_title">Delete %1$s?</string>
+    <string name="delete_text">Only the list goes. The songs stay on the phone.</string>
+    <string name="delete">Delete</string>
+    <string name="keep">Keep</string>
+    <string name="empty">Empty</string>
+    <string name="empty_list">Nothing in it yet. Hold a song anywhere to add it.</string>
+    <string name="empty_favorites">Tap the star on a song that is playing, and it will be here.</string>
+    <string name="empty_queue">Nothing is waiting.</string>
+
+    <string name="sleep">Sleep timer</string>
+    <string name="sleep_text">The music fades out and stops by itself.</string>
+    <string name="sleep_off">Turn it off</string>
+    <string name="sleep_after">After this song</string>
+    <string name="sleep_song">It stops after this song.</string>
+    <string name="in_minutes">In %1$d minutes</string>
+    <plurals name="sleep_left">
+        <item quantity="one">It stops in %1$d minute.</item>
+        <item quantity="other">It stops in %1$d minutes.</item>
+    </plurals>
+
+    <string name="unknown_artist">Unknown artist</string>
+    <string name="various">Several artists</string>
+    <string name="disc">Disc %1$d</string>
+    <string name="minutes">%1$d min</string>
+    <string name="hours">%1$d h %2$d min</string>
+    <plurals name="songs">
+        <item quantity="one">%1$d song</item>
+        <item quantity="other">%1$d songs</item>
+    </plurals>
+    <plurals name="albums">
+        <item quantity="one">%1$d album</item>
+        <item quantity="other">%1$d albums</item>
+    </plurals>
+    <item name="move_up" type="id" />
+    <item name="move_down" type="id" />
+</resources>

@@ -1,0 +1,7 @@
+<!-- Made from icons/palette.svg by icons/make.py. Change that one. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FFFFFFFF" android:fillAlpha=".2" android:strokeColor="#FFFFFFFF" android:strokeWidth="1.75" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M12 3.2a8.8 8.8 0 1 0 0 17.6c1.5 0 2.1-1 1.7-2.2-.6-1.7.3-3.1 2-3.1h2.1a3 3 0 0 0 3-3C20.8 7.3 16.9 3.2 12 3.2z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M6.6 11.6a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M9.1 7.7a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M13.6 7.7a1.2 1.2 0 1 0 2.4 0a1.2 1.2 0 1 0 -2.4 0z" />
+</vector>

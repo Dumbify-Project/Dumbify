@@ -1,0 +1,11 @@
+// Contacts, in place of Android's. People are kept where they always were, in Android's own contacts storage.
+android_app {
+    name: "DumbifyContacts",
+    srcs: ["src/**/*.java"],
+    resource_dirs: ["res"],
+    static_libs: ["DumbifyLook"],
+    sdk_version: "current",
+    privileged: true, // only to see the wallpaper, which the glass bends
+    product_specific: true,
+    overrides: ["Contacts"],
+}

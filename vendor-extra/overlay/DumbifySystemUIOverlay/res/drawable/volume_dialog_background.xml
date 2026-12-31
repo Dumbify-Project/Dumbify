@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android doesn't blur behind the volume panel, so this glass is darker than the notifications to stay readable. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <corners android:radius="30dp" />
+    <solid android:color="@color/dumbify_volume" />
+</shape>

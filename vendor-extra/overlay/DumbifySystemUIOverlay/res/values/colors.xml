@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Kept the same in values-night: Android has night versions of these, and those would win. -->
+    <color name="pin_bouncer_action_button_bg">#1AFFFFFF</color>
+    <color name="bouncer_password_focus_color">#38FFFFFF</color>
+    <!-- The launcher's red -->
+    <color name="global_actions_lite_emergency_background">#FFB03028</color>
+    <color name="global_actions_lite_emergency_icon">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Every plain Android question: the launcher's corners and a thin bright edge. The colour follows light and dark. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android" android:inset="16dp">
+    <shape android:shape="rectangle">
+        <corners android:radius="30dp" />
+        <solid android:color="@color/dumbify_dialog" />
+        <stroke android:width="1dp" android:color="#38FFFFFF" />
+    </shape>
+</inset>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="torrents">Torrents</string>
+    <string name="torrent">Torrent</string>
+    <string name="settings">Settings</string>
+    <string name="none">Nothing here yet. Open a magnet link, paste one below, or pick a torrent file.</string>
+    <string name="paste">Paste a link</string>
+    <string name="add">Add</string>
+    <string name="from_clipboard">Paste a copied link</string>
+    <string name="from_file">Pick a torrent file</string>
+    <string name="back">Back</string>
+    <string name="more">More</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Go on</string>
+    <string name="again">Try again</string>
+    <string name="unnamed">No name yet</string>
+    <string name="one_moment">One moment</string>
+    <string name="no_torrent">That isn\'t a torrent</string>
+    <string name="no_torrent_text">It has to be a magnet link, a torrent file, or an https link to one.</string>
+
+    <string name="looking">Finding out what is in it</string>
+    <string name="looking_text">Someone who has it needs to be found first. That can take a few minutes, or not work at all when nobody has it anymore.</string>
+    <string name="choose">Choose what you want  ·  %1$s</string>
+    <string name="checking">Checking what is already here</string>
+    <string name="nobody">Nobody found yet</string>
+    <string name="starting">Starting</string>
+    <string name="waiting">Waits for Wi-Fi</string>
+    <string name="paused">Paused</string>
+    <string name="moving">Putting it in its place</string>
+    <string name="sharing">Sharing</string>
+    <string name="sharing_at">Sharing, %1$s</string>
+    <string name="failed">Stopped: %1$s</string>
+    <string name="lost">What was kept about it is gone. Add it again.</string>
+    <string name="a_second">%1$s/s</string>
+    <string name="long_time">a long time</string>
+    <string name="under_minute">under a minute</string>
+    <string name="minutes_left">%1$d min left</string>
+    <string name="hours_left">%1$d h %2$d min left</string>
+    <plurals name="torrents"><item quantity="one">%1$d torrent</item><item quantity="other">%1$d torrents</item></plurals>
+    <plurals name="peers"><item quantity="one">From %1$d person</item><item quantity="other">From %1$d people</item></plurals>
+    <string name="gave">%1$s shared</string>
+    <string name="shares">While it downloads, parts of it are shared with others.</string>
+    <string name="where">It is in Download, Torrents. Music and videos also show up in Music and Gallery.</string>
+    <string name="where_title">Where it goes</string>
+
+    <string name="download">Download %1$s</string>
+    <string name="change">Change what is downloaded</string>
+    <string name="pick_one">Nothing is ticked</string>
+    <string name="no_room">No room for %1$s</string>
+    <string name="not_wanted">Left out</string>
+    <string name="of">%1$s of %2$s</string>
+    <string name="too_many">And %1$d more</string>
+    <string name="no_app">No app here can open this</string>
+
+    <string name="copy_link">Copy the link</string>
+    <string name="off_list">Take off this list</string>
+    <string name="remove">Remove</string>
+    <string name="delete_files">Delete with its files</string>
+    <string name="remove_title">Remove %1$s?</string>
+    <string name="files_too">Its files are deleted from the phone.</string>
+    <string name="part_too">What has been downloaded so far is deleted.</string>
+    <string name="keep">Keep</string>
+    <string name="delete">Delete</string>
+    <string name="ok">OK</string>
+    <string name="fetching">Downloads</string>
+    <string name="ready">Finished downloads</string>
+    <string name="is_ready">It is all here.</string>
+
+    <string name="wifi_only">Only on Wi-Fi</string>
+    <string name="wifi_on">Your phone plan is left alone</string>
+    <string name="wifi_off">It may use your phone plan</string>
+    <string name="keep_sharing">Go on sharing</string>
+    <string name="share_on">What is finished is shared with others</string>
+    <string name="share_off">Sharing ends when a download does</string>
+    <string name="down_limit">Download speed</string>
+    <string name="up_limit">Upload speed</string>
+    <string name="no_limit">Any</string>
+    <string name="slow">256 KB</string>
+    <string name="medium">1 MB</string>
+    <string name="fast">5 MB</string>
+    <string name="licenses">Made with</string>
+    <string name="made_with">jlibtorrent and libtorrent, both open source</string>
+    <string name="be_fair">Others in the same torrent can see this phone\'s internet address. What may be downloaded and shared depends on where you live.</string>
+</resources>

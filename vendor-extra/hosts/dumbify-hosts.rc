@@ -1,0 +1,21 @@
+service dumbify-hosts /product/bin/dumbify-hosts
+    user system
+    group system
+    disabled
+    oneshot
+
+on post-fs-data
+    mkdir /data/misc/dumbify 0771 system system
+    exec_start dumbify-hosts
+    mount none /data/misc/dumbify/hosts /system/etc/hosts bind
+
+# A switch was flipped, or the owner's own lists changed.
+on property:persist.dumbify.block.ads=* && property:sys.boot_completed=1
+    start dumbify-hosts
+
+on property:persist.dumbify.block.social=* && property:sys.boot_completed=1
+    start dumbify-hosts
+
+on property:sys.dumbify.hosts=changed
+    start dumbify-hosts
+    setprop sys.dumbify.hosts ""

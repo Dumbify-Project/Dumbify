@@ -1,0 +1,5 @@
+<!-- Made from icons/tray.svg by icons/make.py. Change that one. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FFFFFFFF" android:fillAlpha=".2" android:strokeColor="#FFFFFFFF" android:strokeWidth="1.75" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M3.6 13.2l2.7-7.6A2.2 2.2 0 0 1 8.4 4.2h7.2a2.2 2.2 0 0 1 2.1 1.4l2.7 7.6v4.4a2.2 2.2 0 0 1-2.2 2.2H5.8a2.2 2.2 0 0 1-2.2-2.2z" />
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="1.75" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M3.8 13.2h4.4l1.4 2.4h4.8l1.4-2.4h4.4" />
+</vector>

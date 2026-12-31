@@ -1,0 +1,4 @@
+<!-- Made from icons/text.svg by icons/make.py. Change that one. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="1.75" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M4.2 7.4V5h11.2v2.4M9.8 5v14M7.6 19H12M14.6 13v-1.4h6.2V13M17.7 11.6V19M16.4 19H19" />
+</vector>

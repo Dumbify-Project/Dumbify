@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Time comes from the public NTP pool, not Google's time.android.com. -->
+    <string-array name="config_ntpServers" translatable="false">
+        <item>ntp://0.pool.ntp.org</item>
+        <item>ntp://1.pool.ntp.org</item>
+        <item>ntp://2.pool.ntp.org</item>
+    </string-array>
+    <string name="config_default_dns_server" translatable="false">9.9.9.9</string>
+
+    <!-- The launcher holds and filters notifications, and its Focus timer uses Do Not Disturb.
+         The lock screen shows who is waiting.
+         Both can be taken away in Settings, Apps, Special app access. -->
+    <!-- Never set config_defaultDialer to the launcher. Telecom also takes it for the phone's own fallback call screen, and looks for
+         Android's class name in it. The launcher doesn't have that, and then no call shows at all. The owner is asked instead: CallSetupScreen. -->
+    <!-- Asked about each notification before it makes a sound, so that held ones are quiet and all others sound as usual. -->
+    <string name="config_defaultAssistantAccessComponent" translatable="false">org.dumbify.launcher/org.dumbify.launcher.Assistant</string>
+    <!-- The phone's own gallery may move pictures to Trash without Android asking about each one. -->
+    <string name="config_systemGallery" translatable="false">org.dumbify.gallery</string>
+    <string name="config_defaultListenerAccessPackages" translatable="false">org.dumbify.launcher:org.dumbify.system</string>
+    <string name="config_defaultDndAccessPackages" translatable="false">org.dumbify.launcher:org.dumbify.system</string>
+</resources>

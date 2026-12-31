@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- "Is this Wi-Fi online, or does it want a sign-in page?" Android asks Google. Dumbify asks GrapheneOS's public
+         server, which only returns an empty page. Settings, Dumbify can change it or turn it off. -->
+    <string name="config_captive_portal_http_url" translatable="false">http://connectivitycheck.grapheneos.network/generate_204</string>
+    <string name="config_captive_portal_https_url" translatable="false">https://connectivitycheck.grapheneos.network/generate_204</string>
+    <string-array name="config_captive_portal_fallback_urls" translatable="false">
+        <item>http://grapheneos.online/gen_204</item>
+    </string-array>
+    <!-- Used only when a network names no DNS server of its own. Quad9, not Google. -->
+    <string-array name="config_default_dns_servers" translatable="false">
+        <item>9.9.9.9</item>
+        <item>149.112.112.112</item>
+        <item>2620:fe::fe</item>
+    </string-array>
+    <!-- Don't tell every Wi-Fi network the phone's name. -->
+    <bool name="config_dhcp_client_hostname">false</bool>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="look_hour">Hour</string>
+    <string name="look_minute">Minute</string>
+    <string name="look_half">Morning or afternoon</string>
+    <string name="look_delete">Delete</string>
+    <string name="look_enter">Enter</string>
+    <string name="look_digits">%1$d digits entered</string>
+</resources>

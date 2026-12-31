@@ -1,0 +1,7 @@
+<!-- Made from icons/usb.svg by icons/make.py. Change that one. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="1.75" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M12 17.4V4M9.8 6.2L12 3.4l2.2 2.8M12 14.8l-4.8-2.6V9.8M12 12.6l4.8-2.2V8.2" />
+    <path android:fillColor="#FFFFFFFF" android:fillAlpha=".2" android:strokeColor="#FFFFFFFF" android:strokeWidth="1.75" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M10.1 19.2a1.9 1.9 0 1 0 3.8 0a1.9 1.9 0 1 0 -3.8 0z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M5.8 9a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0 -2.8 0z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M16 5.8h1.6a0.5 0.5 0 0 1 0.5 0.5v1.6a0.5 0.5 0 0 1 -0.5 0.5h-1.6a0.5 0.5 0 0 1 -0.5 -0.5v-1.6a0.5 0.5 0 0 1 0.5 -0.5z" />
+</vector>

@@ -1,0 +1,11 @@
+// Music, in place of Twelve. Plays what is on the phone. Streaming from a server at home, which Twelve could, is left to apps from the Store.
+android_app {
+    name: "DumbifyMusic",
+    srcs: ["src/**/*.java"],
+    resource_dirs: ["res"],
+    static_libs: ["DumbifyLook"],
+    sdk_version: "current",
+    privileged: true, // only to see the wallpaper, which the glass bends
+    product_specific: true,
+    overrides: ["Twelve"],
+}

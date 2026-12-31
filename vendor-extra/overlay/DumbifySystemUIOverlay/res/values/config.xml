@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- One sheet of glass per notification, not a second sheet behind them all. -->
+    <bool name="notification_scrim_transparent">true</bool>
+    <!-- Same corners as the launcher's panels -->
+    <dimen name="notification_corner_radius">30dp</dimen>
+</resources>

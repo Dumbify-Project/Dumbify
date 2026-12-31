@@ -1,0 +1,6 @@
+runtime_resource_overlay {
+    name: "DumbifyFirstBootOverlay",
+    product_specific: true,
+    // Without this, a value repeated for night or for wider phones is dropped as a duplicate, and Android's own wins there.
+    aaptflags: ["--no-resource-deduping"],
+}

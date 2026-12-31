@@ -1,0 +1,5 @@
+<!-- Made from icons/rain.svg by icons/make.py. Change that one. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FFFFFFFF" android:fillAlpha=".2" android:strokeColor="#FFFFFFFF" android:strokeWidth="1.75" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M7 15.4a4.6 4.6 0 0 1-.4-9.2 6.2 6.2 0 0 1 11.7 1.9 3.7 3.7 0 0 1-.6 7.3z" />
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="1.75" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M8 18.2l-1 2.4M12.5 18.2l-1 2.4M17 18.2l-1 2.4" />
+</vector>

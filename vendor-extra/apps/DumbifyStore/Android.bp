@@ -1,0 +1,10 @@
+// Store. A short list of apps, each from its maker or F-Droid, each held to its signing key. It installs, updates and removes only those.
+android_app {
+    name: "DumbifyStore",
+    srcs: ["src/**/*.java"],
+    resource_dirs: ["res"],
+    static_libs: ["DumbifyLook"],
+    sdk_version: "current",
+    privileged: true, // to see the wallpaper, which the glass bends, and to install what the owner asks for
+    product_specific: true,
+}

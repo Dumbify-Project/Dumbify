@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reminders">Reminders</string>
+    <string name="reminder">Reminder</string>
+    <string name="new_one">New reminder</string>
+    <string name="today">Today</string>
+    <string name="tomorrow">Tomorrow</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="next_week">In a week</string>
+    <string name="late">Late</string>
+    <string name="planned">Planned</string>
+    <string name="lists">Lists</string>
+    <string name="done">Done</string>
+    <string name="open">Not done</string>
+    <string name="done_it">Done</string>
+    <string name="in_hour">In an hour</string>
+    <string name="all">All</string>
+    <string name="new_list">New list</string>
+    <string name="empty_today">Nothing for today.</string>
+    <string name="empty_planned">Nothing planned.</string>
+    <string name="empty_list">Nothing in here.</string>
+    <string name="empty_done">What you tick shows up here.</string>
+    <string name="tick">Tick %1$s</string>
+    <string name="again_at">Again %1$s</string>
+    <string name="add">Add</string>
+    <string name="not_then">%1$s. Tap if that isn\'t meant as a time</string>
+    <string name="went_all">Saved under Lists, All.</string>
+    <string name="went_when">Saved for %1$s.</string>
+    <string name="more">More</string>
+    <string name="back">Back</string>
+    <string name="edit">Edit</string>
+    <string name="rename">Rename</string>
+    <string name="name">Name</string>
+    <string name="save">Save</string>
+    <string name="keep">Keep</string>
+    <string name="delete">Delete</string>
+    <string name="delete_list">Delete list</string>
+    <string name="delete_title">Delete %1$s?</string>
+    <string name="all_times">It won\'t come back on any other day either.</string>
+    <string name="clear_done">Delete all of these</string>
+    <string name="clear_title">Delete everything that is done?</string>
+    <string name="forever">It can\'t be brought back.</string>
+    <string name="leave">Save what you changed?</string>
+    <string name="throw_away">Don\'t save</string>
+    <string name="what">What is it about?</string>
+    <string name="note">Note</string>
+    <string name="on_day">On a day</string>
+    <string name="at_time">At a time</string>
+    <string name="in_morning">You are reminded at %1$s</string>
+    <string name="repeats">Repeats</string>
+    <string name="how_often">How often</string>
+    <string name="never">Never</string>
+    <string name="daily">Daily</string>
+    <string name="weekly">Weekly</string>
+    <string name="monthly">Monthly</string>
+    <string name="yearly">Yearly</string>
+    <string name="weekdays">Every weekday</string>
+    <string name="list">List</string>
+    <string name="no_list">None</string>
+    <string name="not_saved">This could not be saved. Is the phone full?</string>
+    <plurals name="with_it"><item quantity="one">%1$d reminder goes with it.</item><item quantity="other">%1$d reminders go with it.</item></plurals>
+    <plurals name="every_day"><item quantity="one">Every day</item><item quantity="other">Every %1$d days</item></plurals>
+    <plurals name="every_week"><item quantity="one">Every week</item><item quantity="other">Every %1$d weeks</item></plurals>
+    <plurals name="every_month"><item quantity="one">Every month</item><item quantity="other">Every %1$d months</item></plurals>
+    <plurals name="every_year"><item quantity="one">Every year</item><item quantity="other">Every %1$d years</item></plurals>
+</resources>

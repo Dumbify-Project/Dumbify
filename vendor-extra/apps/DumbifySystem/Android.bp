@@ -1,0 +1,22 @@
+// Settings, Dumbify. Also the place where LineageOS apps are left out: every module named in `overrides` is not built in.
+// Suggest a change by editing that list. Nothing here stops anyone from installing the same app later.
+android_app {
+    name: "DumbifySystem",
+    srcs: ["src/**/*.java"],
+    resource_dirs: ["res"],
+    static_libs: ["DumbifyLook"],
+    platform_apis: true,
+    certificate: "platform",
+    privileged: true,
+    product_specific: true,
+    overrides: [
+        "Jelly", // web browser. WebView stays, because many apps need it to draw their own pages
+        "Camelot", // PDF viewer
+        "Profiles", // automatic profiles, which overlap with Focus
+        "Updater", // offers official LineageOS builds, which would undo Dumbify. Returns when we have our own updates
+        "PhotoTable", // photo screen saver
+        "PrintRecommendationService", // suggests printer apps from the Play Store
+        "HotwordEnrollmentOKGoogle", // "OK Google" training, useless without Google
+        "HotwordEnrollmentXGoogle",
+    ],
+}

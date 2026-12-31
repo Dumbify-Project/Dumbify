@@ -1,0 +1,8 @@
+<!-- Made from icons/music.svg by icons/make.py. Change that one. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <group android:translateX="33" android:translateY="33" android:scaleX="1.75" android:scaleY="1.75">
+        <path android:strokeColor="#FFFFFFFF" android:strokeWidth="1.75" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M9 17.6V5.8l10.4-2.2v11.8" />
+        <path android:fillColor="#FFFFFFFF" android:fillAlpha=".2" android:strokeColor="#FFFFFFFF" android:strokeWidth="1.75" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M3.6 17.6a2.7 2.7 0 1 0 5.4 0a2.7 2.7 0 1 0 -5.4 0z" />
+        <path android:fillColor="#FFFFFFFF" android:fillAlpha=".2" android:strokeColor="#FFFFFFFF" android:strokeWidth="1.75" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M14 15.4a2.7 2.7 0 1 0 5.4 0a2.7 2.7 0 1 0 -5.4 0z" />
+    </group>
+</vector>

@@ -1,0 +1,41 @@
+Subject: Turn on Android's own glass for more of the system
+
+Android 17 has code that blurs behind the volume panel, the power menu, and lock screen buttons and notifications,
+but LineageOS 24.0 leaves these switches at their default, off. Dumbify OS uses glass everywhere.
+
+diff --git a/release/aconfig/cp2a/com.android.systemui/blur_on_more_surfaces_flag_values.textproto b/release/aconfig/cp2a/com.android.systemui/blur_on_more_surfaces_flag_values.textproto
+new file mode 100644
+index 0000000..7985f5e
+--- /dev/null
++++ b/release/aconfig/cp2a/com.android.systemui/blur_on_more_surfaces_flag_values.textproto
+@@ -0,0 +1,6 @@
++flag_value {
++  package: "com.android.systemui"
++  name: "blur_on_more_surfaces"
++  state: ENABLED
++  permission: READ_ONLY
++}
+diff --git a/release/aconfig/cp2a/com.android.systemui/enable_lockscreen_blur_flag_values.textproto b/release/aconfig/cp2a/com.android.systemui/enable_lockscreen_blur_flag_values.textproto
+new file mode 100644
+index 0000000..5aa1fce
+--- /dev/null
++++ b/release/aconfig/cp2a/com.android.systemui/enable_lockscreen_blur_flag_values.textproto
+@@ -0,0 +1,6 @@
++flag_value {
++  package: "com.android.systemui"
++  name: "enable_lockscreen_blur"
++  state: ENABLED
++  permission: READ_ONLY
++}
+diff --git a/release/aconfig/cp2a/com.android.systemui/lockscreen_blur_for_notifications_flag_values.textproto b/release/aconfig/cp2a/com.android.systemui/lockscreen_blur_for_notifications_flag_values.textproto
+new file mode 100644
+index 0000000..68893cd
+--- /dev/null
++++ b/release/aconfig/cp2a/com.android.systemui/lockscreen_blur_for_notifications_flag_values.textproto
+@@ -0,0 +1,6 @@
++flag_value {
++  package: "com.android.systemui"
++  name: "lockscreen_blur_for_notifications"
++  state: ENABLED
++  permission: READ_ONLY
++}

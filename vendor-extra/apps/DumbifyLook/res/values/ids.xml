@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="look_wears" type="id" />
+    <item name="look_picture" type="id" />
+    <item name="look_words" type="id" />
+    <item name="look_bud_1" type="id" />
+    <item name="look_bud_2" type="id" />
+    <item name="look_bud_3" type="id" />
+    <item name="look_scroll" type="id" />
+</resources>

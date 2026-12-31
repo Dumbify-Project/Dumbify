@@ -1,0 +1,10 @@
+// Reminders. LineageOS has none, so it takes nobody's place.
+android_app {
+    name: "DumbifyReminders",
+    srcs: ["src/**/*.java"],
+    resource_dirs: ["res"],
+    static_libs: ["DumbifyLook"],
+    sdk_version: "current",
+    privileged: true, // only to see the wallpaper, which the glass bends
+    product_specific: true,
+}

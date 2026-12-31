@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calendar">Calendar</string>
+    <string name="before">Month before</string>
+    <string name="after">Month after</string>
+    <string name="today">Today</string>
+    <string name="tomorrow">Tomorrow</string>
+    <string name="nothing">Nothing planned</string>
+    <string name="add">New event</string>
+    <string name="all_day">All day</string>
+    <string name="until">until %1$s</string>
+    <string name="untitled">No name</string>
+    <string name="ask">Dumbify needs your permission to show your calendar.</string>
+    <string name="allow">Allow</string>
+
+    <string name="new_event">New event</string>
+    <string name="event">Event</string>
+    <string name="what">What is it?</string>
+    <string name="where">Where?</string>
+    <string name="notes">Notes</string>
+    <string name="starts">Starts</string>
+    <string name="ends">Ends</string>
+    <string name="repeats">Repeats</string>
+    <string name="own_repeat">It repeats in its own way, and stays that way unless you choose here.</string>
+    <string name="never">Never</string>
+    <string name="daily">Day</string>
+    <string name="weekly">Week</string>
+    <string name="monthly">Month</string>
+    <string name="yearly">Year</string>
+    <string name="reminder">Reminder</string>
+    <string name="own_reminder">It has its own reminders, and keeps them unless you choose here.</string>
+    <string name="no_reminder">None</string>
+    <string name="at_start">At start</string>
+    <string name="ten_minutes">10 min</string>
+    <string name="one_hour">1 hour</string>
+    <string name="one_day">1 day</string>
+    <string name="evening_before">Evening before</string>
+    <string name="morning_before">Day before</string>
+    <string name="in_calendar">Calendar</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="only_this">Only this one</string>
+    <string name="all_of_them">All of them</string>
+    <string name="save_which">This event repeats. Change which?</string>
+    <string name="delete_which">This event repeats. Delete which?</string>
+    <string name="delete_sure">Delete this event?</string>
+    <string name="keep">Keep it</string>
+    <string name="leave">Leave without saving?</string>
+    <string name="throw_away">Don’t save</string>
+    <string name="read_only">This calendar can only be read here.</string>
+    <string name="gone">This event isn’t there anymore.</string>
+    <string name="not_saved">Couldn’t save. Try again.</string>
+    <string name="phone">This phone</string>
+    <string name="reminders">Reminders</string>
+</resources>

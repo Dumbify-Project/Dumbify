@@ -1,0 +1,5 @@
+<!-- Made from icons/shield.svg by icons/make.py. Change that one. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FFFFFFFF" android:fillAlpha=".2" android:strokeColor="#FFFFFFFF" android:strokeWidth="1.75" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M12 3.2l7.4 2.7v5.5c0 4.6-3 8-7.4 9.5-4.4-1.5-7.4-4.9-7.4-9.5V5.9z" />
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="1.75" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M8.8 11.9l2.3 2.3 4.2-4.5" />
+</vector>

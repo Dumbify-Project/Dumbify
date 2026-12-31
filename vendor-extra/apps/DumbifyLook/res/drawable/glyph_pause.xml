@@ -1,0 +1,5 @@
+<!-- Made from icons/pause.svg by icons/make.py. Change that one. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FFFFFFFF" android:strokeColor="#FFFFFFFF" android:strokeWidth="1.75" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M7.8 4.8h1.2a1.4 1.4 0 0 1 1.4 1.4v11.6a1.4 1.4 0 0 1 -1.4 1.4h-1.2a1.4 1.4 0 0 1 -1.4 -1.4v-11.6a1.4 1.4 0 0 1 1.4 -1.4z" />
+    <path android:fillColor="#FFFFFFFF" android:strokeColor="#FFFFFFFF" android:strokeWidth="1.75" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M15 4.8h1.2a1.4 1.4 0 0 1 1.4 1.4v11.6a1.4 1.4 0 0 1 -1.4 1.4h-1.2a1.4 1.4 0 0 1 -1.4 -1.4v-11.6a1.4 1.4 0 0 1 1.4 -1.4z" />
+</vector>

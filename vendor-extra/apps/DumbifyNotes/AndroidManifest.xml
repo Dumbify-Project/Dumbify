@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- It asks for no internet permission: what is written here can only leave when the owner shares it. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.dumbify.notes">
+    <!-- Glass bends the wallpaper, so it has to see it. -->
+    <uses-permission android:name="android.permission.READ_WALLPAPER_INTERNAL" />
+    <queries><package android:name="org.dumbify.reminders" /></queries>
+    <application
+        android:allowBackup="false"
+        android:icon="@drawable/ic_notes"
+        android:label="@string/notes"
+        android:theme="@style/Dumbify">
+        <activity
+            android:name=".MainActivity"
+            android:configChanges="uiMode"
+            android:exported="true"
+            android:windowSoftInputMode="stateAlwaysHidden|adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".EditActivity"
+            android:configChanges="uiMode|orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden"
+            android:exported="true"
+            android:label="@string/new_note"
+            android:windowSoftInputMode="stateHidden|adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.CREATE_NOTE" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <action android:name="android.intent.action.PROCESS_TEXT" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

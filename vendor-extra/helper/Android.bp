@@ -1,0 +1,6 @@
+sh_binary {
+    name: "dumbify-do",
+    src: "dumbify-do.sh",
+    init_rc: ["dumbify-do.rc"],
+    product_specific: true,
+}

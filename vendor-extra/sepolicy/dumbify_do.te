@@ -1,0 +1,15 @@
+# helper/dumbify-do.sh: the shell user, and only the seven services it talks to.
+type dumbify_do, domain, coredomain;
+type dumbify_do_exec, exec_type, file_type, system_file_type;
+init_daemon_domain(dumbify_do)
+allow dumbify_do { shell_exec toolbox_exec system_file }:file rx_file_perms;
+binder_use(dumbify_do)
+binder_call(dumbify_do, system_server)
+binder_call(dumbify_do, bluetooth)
+binder_call(system_server, dumbify_do)       # each answers through a callback
+binder_call(bluetooth, dumbify_do)
+allow { system_server bluetooth } dumbify_do:fifo_file { getattr read write append };      # what went wrong, for the log
+allow dumbify_do { appops_service bluetooth_manager_service notification_service connectivity_service role_service settings_service wifi_service }:service_manager find;
+allow dumbify_do dumbify_data_file:dir rw_dir_perms;
+allow dumbify_do dumbify_data_file:file create_file_perms;
+set_prop(dumbify_do, dumbify_prop)

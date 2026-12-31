@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Glass on light backgrounds -->
+    <color name="customColorSurfaceEffect1">#8CEEF6F6</color>
+    <!-- Keys and buttons in glass, the PIN pad above all -->
+    <color name="customColorSurfaceEffect2">#40FFFFFF</color>
+</resources>

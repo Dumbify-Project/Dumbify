@@ -1,0 +1,5 @@
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background><color android:color="#FF3F6E8C" /></background>
+    <foreground android:drawable="@drawable/ic_magnet" />
+    <monochrome android:drawable="@drawable/ic_magnet" />
+</adaptive-icon>

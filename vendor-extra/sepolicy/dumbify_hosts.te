@@ -1,0 +1,19 @@
+# Builds /data/misc/dumbify/hosts from the lists that are switched on.
+type dumbify_hosts, domain, coredomain;
+type dumbify_hosts_exec, exec_type, file_type, system_file_type;
+type dumbify_data_file, file_type, data_file_type, core_data_file_type;
+system_internal_prop(dumbify_prop)
+
+init_daemon_domain(dumbify_hosts)
+allow dumbify_hosts { shell_exec toolbox_exec system_file }:file rx_file_perms;
+allow dumbify_hosts dumbify_data_file:dir rw_dir_perms;
+allow dumbify_hosts dumbify_data_file:file create_file_perms;
+get_prop(dumbify_hosts, dumbify_prop)
+
+# init puts the finished list in place of /system/etc/hosts, and the resolver inside netd reads it.
+allow init system_file:file mounton;
+allow netd dumbify_data_file:dir search;
+allow netd dumbify_data_file:file r_file_perms;
+
+# Dumbify's settings run as system: they flip the switches and ask the helper for the rest.
+set_prop(system_app, dumbify_prop)

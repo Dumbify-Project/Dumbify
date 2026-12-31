@@ -1,0 +1,14 @@
+// The home screen, an ordinary app like any other launcher, so the owner can switch to a different one. It becomes home on
+// the first start because apps/DumbifySystem gives it that role once (FirstHome.java). Don't give its home filter a
+// priority in the manifest: Android would then open it even after the owner has chosen another launcher.
+// The APK isn't in git: scripts/build/README.md says how to make it.
+android_app_import {
+    name: "DumbifyLauncher",
+    apk: "DumbifyLauncher.apk",
+    default_dev_cert: true,
+    privileged: true, // to be asked about notifications before they sound
+    product_specific: true,
+    dex_preopt: {
+        enabled: true,
+    },
+}

@@ -1,0 +1,21 @@
+.DS_Store
+.gradle/
+.kotlin/
+build/
+!/scripts/build/
+local.properties
+*.jks
+*.keystore
+*.pk8
+*.pem
+.env
+
+# Personal phone backups. Never commit.
+/backup/
+__pycache__/
+
+# Keys and passwords. Never commit.
+.secrets/
+
+# Not ours to share: see NOTICE. Never commit.
+/private/

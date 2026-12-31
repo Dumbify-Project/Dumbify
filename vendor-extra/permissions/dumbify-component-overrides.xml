@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Takes Android's Settings out of the list of apps, where ours stands instead. Android's still opens from ours,
+     from "All Android settings", and from any app that asks for it. -->
+<config>
+    <component-override package="com.android.settings">
+        <component class=".Settings" enabled="false" />
+    </component-override>
+    <!-- The same for Android's Files. Other apps still choose files through it. -->
+    <component-override package="com.android.documentsui">
+        <component class=".LauncherActivity" enabled="false" />
+        <component class=".ViewDownloadsActivity" enabled="false" />
+    </component-override>
+</config>

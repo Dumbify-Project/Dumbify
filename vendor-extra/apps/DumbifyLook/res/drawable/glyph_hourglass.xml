@@ -1,0 +1,5 @@
+<!-- Made from icons/hourglass.svg by icons/make.py. Change that one. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FFFFFFFF" android:fillAlpha=".2" android:strokeColor="#FFFFFFFF" android:strokeWidth="1.75" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M6.6 3.6h10.8v2.8c0 2.8-3.2 3.8-3.2 5.6s3.2 2.8 3.2 5.6v2.8H6.6v-2.8c0-2.8 3.2-3.8 3.2-5.6S6.6 9.2 6.6 6.4z" />
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="1.75" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M5 3.6h14M5 20.4h14" />
+</vector>

@@ -1,0 +1,3 @@
+/(product|system/product)/bin/dumbify-hosts     u:object_r:dumbify_hosts_exec:s0
+/(product|system/product)/bin/dumbify-do        u:object_r:dumbify_do_exec:s0
+/data/misc/dumbify(/.*)?                         u:object_r:dumbify_data_file:s0

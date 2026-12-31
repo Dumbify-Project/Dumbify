@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- LineageOS writes these once, the first time the phone starts. After that they are the owner's to change.
+         Only for settings that have no default of their own in DumbifySettingsDefaultsOverlay. -->
+    <string-array name="configs_first_boot_base" translatable="false">
+        <!-- Android's own lock screen, which only shows if ours is turned off or a call is on: a clock at the top left. -->
+        <item>secure/lockscreen_use_double_line_clock=0</item>
+        <item>secure/notification_bubbles=0</item>
+    </string-array>
+</resources>

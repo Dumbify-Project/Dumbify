@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="files">Files</string>
+    <string name="downloads">Downloads</string>
+    <string name="documents">Documents</string>
+    <string name="music">Music</string>
+    <string name="recordings">Recordings</string>
+    <string name="phone">This phone</string>
+    <string name="card">Memory card</string>
+    <string name="usb">USB drive</string>
+    <string name="trash">Trash</string>
+    <string name="trash_empty">Trash is empty</string>
+    <string name="trash_text">What is here is gone for good 30 days after you deleted it.</string>
+    <string name="free">%1$s free of %2$s</string>
+    <string name="ask">Dumbify needs your permission to show the files on this phone.</string>
+    <string name="allow">Allow</string>
+    <string name="search">Search</string>
+    <string name="empty">Nothing in here</string>
+    <string name="none_found">Nothing by that name</string>
+    <string name="closed">Android doesn’t let any app look in here.</string>
+    <string name="under">%1$s, %2$s</string>
+    <string name="new_folder">New folder</string>
+    <string name="name">Name</string>
+    <string name="make">Make it</string>
+    <string name="save">Save</string>
+    <string name="rename">Rename</string>
+    <string name="taken">There is one by that name already.</string>
+    <string name="bad_name">A name can’t be empty or have / in it.</string>
+    <string name="sort">Sort</string>
+    <string name="by_name">Sorted by name</string>
+    <string name="by_date">Newest first</string>
+    <string name="by_size">Largest first</string>
+    <string name="delete">Delete</string>
+    <string name="for_good">Delete for good</string>
+    <string name="restore">Restore</string>
+    <string name="share">Share</string>
+    <string name="copy">Copy</string>
+    <string name="move">Move</string>
+    <string name="unpack">Unpack</string>
+    <string name="pack">Zip</string>
+    <string name="cancel">Cancel</string>
+    <string name="copy_here">Copy here</string>
+    <string name="move_here">Move here</string>
+    <string name="to_where">Open the folder it should go to</string>
+    <string name="working">Working…</string>
+    <string name="done_some">%1$s of %2$s</string>
+    <string name="not_done">That didn’t work for all of them.</string>
+    <string name="no_room">There isn’t enough room for that.</string>
+    <string name="inside">A folder can’t go into itself.</string>
+    <string name="no_app">No app here can open this.</string>
+    <string name="archive">Archive.zip</string>
+    <plurals name="things">
+        <item quantity="one">%1$s item</item>
+        <item quantity="other">%1$s items</item>
+    </plurals>
+    <plurals name="chosen">
+        <item quantity="one">%1$s chosen</item>
+        <item quantity="other">%1$s chosen</item>
+    </plurals>
+    <plurals name="to_trash">
+        <item quantity="one">Move %1$s to Trash?</item>
+        <item quantity="other">Move %1$s to Trash?</item>
+    </plurals>
+    <plurals name="gone_for_good">
+        <item quantity="one">Delete %1$s for good? This can’t be undone.</item>
+        <item quantity="other">Delete %1$s for good? This can’t be undone.</item>
+    </plurals>
+</resources>

@@ -1,0 +1,4 @@
+<!-- Made from icons/warm.svg by icons/make.py. Change that one. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="1.75" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M4 19.4h16M6 16a6 6 0 1 1 12 0M12 3v2.6M3.9 7.9l1.7 1.7M20.1 7.9l-1.7 1.7M2.4 16h1M20.6 16h1" />
+</vector>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock">Clock</string>
+    <string name="alarms">Alarms</string>
+    <string name="timer">Timer</string>
+    <string name="stopwatch">Stopwatch</string>
+
+    <string name="alarm">Alarm</string>
+    <string name="none">No alarms</string>
+    <string name="all_off">All alarms are off</string>
+    <string name="rings_in">Rings in %1$s</string>
+    <string name="add">New alarm</string>
+    <string name="once">Once</string>
+    <string name="today">Today</string>
+    <string name="tomorrow">Tomorrow</string>
+    <string name="every_day">Every day</string>
+    <string name="weekdays">Weekdays</string>
+    <string name="weekends">Weekends</string>
+    <string name="snoozed">Snoozed until %1$s</string>
+    <string name="delete">Delete</string>
+    <string name="done">Done</string>
+
+    <string name="hours">hours</string>
+    <string name="minutes">minutes</string>
+    <string name="seconds">seconds</string>
+    <string name="start">Start</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="cancel">Cancel</string>
+    <string name="reset">Reset</string>
+    <string name="paused">Paused, %1$s left</string>
+    <string name="paused_at">Paused at %1$s</string>
+
+    <string name="stop">Stop</string>
+    <string name="snooze">Snooze for %1$s</string>
+    <string name="snooze_short">Snooze</string>
+    <string name="more_time">1 more minute</string>
+    <string name="time_up">Time’s up: %1$s</string>
+
+    <string name="missed">Missed alarm</string>
+    <string name="missed_timer">Missed timer</string>
+    <string name="channel_ring">Ringing alarms and timers</string>
+    <string name="channel_run">Running timers and stopwatch</string>
+    <string name="channel_missed">Missed alarms</string>
+</resources>

@@ -1,0 +1,20 @@
+Dumbify OS
+Copyright 2026 The Dumbify Project
+
+Licensed under the Apache License, Version 2.0 (see LICENSE), except for the parts below, which keep their own licenses.
+
+In this repository
+- Figtree, the typeface, by Erik D. Kennedy: SIL Open Font License 1.1 (launcher/licenses/Figtree-OFL.txt)
+- Blocked domains, from StevenBlack/hosts: MIT (licenses/StevenBlack-hosts-MIT.txt)
+- The glass's refraction and the moving knob come from Glassparency, by this project's own author: MIT
+- App logos in the Store belong to their makers. They are shown only to point to those apps, and none of their makers endorses Dumbify
+
+Fetched while building, not kept here
+- jlibtorrent (MIT), libtorrent (BSD), Boost and OpenSSL (Apache 2.0), the engine of Torrents: vendor-extra/apps/DumbifyTorrents/engine/NOTICE.txt
+- Jetpack Compose, AndroidX and Kotlin, in the launcher: Apache 2.0
+
+The sounds and pictures in Focus are composed and painted by scripts/focus/make.py, the wallpapers and the boot animation by scripts of
+their own. No recordings, samples or photos are used.
+
+Dumbify runs on top of LineageOS and is not part of it, nor endorsed by it. LineageOS is a trademark of LineageOS LLC. OnePlus and
+Android are trademarks of their owners. No LineageOS, OnePlus or Qualcomm files are in this repository.

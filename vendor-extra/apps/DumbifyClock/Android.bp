@@ -1,0 +1,12 @@
+// Clock: alarms, timers and a stopwatch, in place of Android's.
+android_app {
+    name: "DumbifyClock",
+    srcs: ["src/**/*.java"],
+    resource_dirs: ["res"],
+    static_libs: ["DumbifyLook"],
+    sdk_version: "system_current",
+    certificate: "platform",
+    privileged: true, // only to see the wallpaper, which the glass bends
+    product_specific: true,
+    overrides: ["DeskClock"],
+}

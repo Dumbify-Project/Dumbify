@@ -1,0 +1,73 @@
+# One service for each thing, so that two never wait for each other. dumbify-do.sh says what they do.
+
+service dumbify-do-wifi /product/bin/dumbify-do wifi
+    user shell
+    group system
+    disabled
+    oneshot
+
+on property:sys.dumbify.do.wifi=*
+    start dumbify-do-wifi
+
+service dumbify-do-bluetooth /product/bin/dumbify-do bluetooth
+    user shell
+    group system
+    disabled
+    oneshot
+
+on property:sys.dumbify.do.bluetooth=*
+    start dumbify-do-bluetooth
+
+service dumbify-do-flight /product/bin/dumbify-do flight
+    user shell
+    group system
+    disabled
+    oneshot
+
+on property:sys.dumbify.do.flight=*
+    start dumbify-do-flight
+
+service dumbify-do-overlay /product/bin/dumbify-do overlay
+    user shell
+    group system
+    disabled
+    oneshot
+
+on property:sys.dumbify.do.overlay=*
+    start dumbify-do-overlay
+
+service dumbify-do-home /product/bin/dumbify-do home
+    user shell
+    group system
+    disabled
+    oneshot
+
+on property:sys.dumbify.do.home=*
+    start dumbify-do-home
+
+service dumbify-do-lists /product/bin/dumbify-do lists
+    user shell
+    group system
+    disabled
+    oneshot
+
+on property:sys.dumbify.do.lists=*
+    start dumbify-do-lists
+
+service dumbify-do-rights /product/bin/dumbify-do rights
+    user shell
+    group system
+    disabled
+    oneshot
+
+on property:sys.dumbify.do.rights=*
+    start dumbify-do-rights
+
+service dumbify-do-assist /product/bin/dumbify-do assist
+    user shell
+    group system
+    disabled
+    oneshot
+
+on property:sys.dumbify.do.assist=*
+    start dumbify-do-assist

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calculator">Calculator</string>
+    <string name="clear">Clear</string>
+    <string name="back">Delete</string>
+    <string name="percent">Percent</string>
+    <string name="divide">Divide</string>
+    <string name="times">Times</string>
+    <string name="minus">Minus</string>
+    <string name="plus">Plus</string>
+    <string name="point">Point</string>
+    <string name="equals">Equals</string>
+    <string name="impossible">Can’t divide by zero</string>
+    <string name="too_big">Too large</string>
+</resources>

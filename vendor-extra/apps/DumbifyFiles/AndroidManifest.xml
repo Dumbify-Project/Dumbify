@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- It may see all files, so it has no internet permission. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.dumbify.files">
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <!-- Glass bends the wallpaper, so it has to see it. -->
+    <uses-permission android:name="android.permission.READ_WALLPAPER_INTERNAL" />
+    <application
+        android:allowBackup="false"
+        android:icon="@drawable/ic_files"
+        android:label="@string/files"
+        android:theme="@style/Dumbify">
+        <activity
+            android:name=".MainActivity"
+            android:configChanges="uiMode"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.LAUNCHER" />
+                <category android:name="android.intent.category.APP_FILES" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".DownloadsActivity"
+            android:exported="true"
+            android:theme="@style/Dumbify.Clear">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW_DOWNLOADS" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".FolderActivity" android:configChanges="uiMode" android:exported="false" />
+        <provider
+            android:name=".HandProvider"
+            android:authorities="org.dumbify.files.hand"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+    </application>
+</manifest>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="store">Store</string>
+    <string name="apps">Apps</string>
+    <string name="yours">Yours</string>
+    <string name="search">Search</string>
+    <string name="messages">Messages</string>
+    <string name="listen">Listening</string>
+    <string name="ways">Getting around</string>
+    <string name="keys">Signing in</string>
+    <string name="useful">Useful</string>
+    <string name="about">About the Store</string>
+    <string name="intro">A short list, on purpose. Each app comes straight from its maker or from F-Droid, and is checked before it is installed.</string>
+    <string name="get">Get</string>
+    <string name="open">Open</string>
+    <string name="update">Update</string>
+    <string name="remove">Remove</string>
+    <string name="keep">Keep</string>
+    <string name="stop">Stop</string>
+    <string name="waiting">Waiting</string>
+    <string name="checking">Checking</string>
+    <string name="installing">Installing</string>
+    <string name="getting">Getting %1$s</string>
+    <string name="none_found">Nothing here by that name.</string>
+    <string name="none_yet">Apps you get here will be listed on this page.</string>
+    <string name="fresh">Keep them up to date</string>
+    <string name="fresh_text">At night, while charging on Wi-Fi</string>
+    <string name="fresh_off">Only when you say so</string>
+    <string name="all_fresh">Everything is up to date</string>
+    <string name="looking">Looking for updates</string>
+    <string name="from_fdroid">From F-Droid, which builds or checks it from its open source</string>
+    <string name="from_maker">Straight from its maker</string>
+    <string name="self">It keeps itself up to date</string>
+    <string name="size">%1$s to download</string>
+    <string name="version">Version %1$s</string>
+    <string name="remove_title">Remove %1$s?</string>
+    <string name="remove_text">Its settings and anything only kept in it will be gone.</string>
+    <string name="bad_net">Couldn’t reach it. Check your connection and try again.</string>
+    <string name="bad_key">This wasn’t signed by its maker, so it was not installed.</string>
+    <string name="bad_space">There isn’t enough room on this phone.</string>
+    <string name="bad_other">Android wouldn’t install it.</string>
+    <string name="bad_twin">Another version of it, from somewhere else, is already here. Remove that one first.</string>
+    <string name="browsers">Browsers</string>
+    <string name="browsers_text">Here when you need one</string>
+    <string name="folded">Closed</string>
+    <string name="unfolded">Open</string>
+</resources>

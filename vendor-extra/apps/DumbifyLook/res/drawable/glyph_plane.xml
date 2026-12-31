@@ -1,0 +1,4 @@
+<!-- Made from icons/plane.svg by icons/make.py. Change that one. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FFFFFFFF" android:fillAlpha=".2" android:strokeColor="#FFFFFFFF" android:strokeWidth="1.75" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M13.7 8.9V4.9a1.7 1.7 0 0 0-3.4 0v4L2.8 13.6v2.2l7.5-2.1v4.1L8 19.5v1.7l4-1 4 1v-1.7l-2.3-1.7v-4.1l7.5 2.1v-2.2z" />
+</vector>

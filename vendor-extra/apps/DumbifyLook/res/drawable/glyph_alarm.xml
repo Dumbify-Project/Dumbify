@@ -1,0 +1,5 @@
+<!-- Made from icons/alarm.svg by icons/make.py. Change that one. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FFFFFFFF" android:fillAlpha=".2" android:strokeColor="#FFFFFFFF" android:strokeWidth="1.75" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M4.6 13a7.4 7.4 0 1 0 14.8 0a7.4 7.4 0 1 0 -14.8 0z" />
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="1.75" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M12 9v4.2l2.6 1.6M2.9 7.3l3.3-3.1M21.1 7.3l-3.3-3.1M6.6 18.8L5 20.8M17.4 18.8l1.6 2" />
+</vector>

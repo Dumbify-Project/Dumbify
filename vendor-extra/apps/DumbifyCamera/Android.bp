@@ -1,0 +1,15 @@
+// Camera, in place of Aperture. The framework overlay of Aperture names that one as the phone's camera, so it goes too.
+android_app {
+    name: "DumbifyCamera",
+    srcs: ["src/**/*.java"],
+    resource_dirs: ["res"],
+    static_libs: ["DumbifyLook"],
+    sdk_version: "current",
+    privileged: true, // only to see the wallpaper, which the glass bends
+    product_specific: true,
+    overrides: [
+        "Aperture",
+        "ApertureLensLauncher",
+        "ApertureFrameworksBaseOverlay",
+    ],
+}

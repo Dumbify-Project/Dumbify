@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="contacts">Contacts</string>
+    <string name="search">Search</string>
+    <string name="add">New</string>
+    <string name="favourites">Favorites</string>
+    <string name="nobody">Nobody here yet</string>
+    <string name="nobody_found">Nobody by that name</string>
+    <string name="to_whom">Add to whom?</string>
+    <string name="move">Bring in or save contacts</string>
+    <string name="ask">Dumbify needs your permission to show your contacts.</string>
+    <string name="allow">Allow</string>
+    <string name="unnamed">No name</string>
+
+    <string name="call">Call</string>
+    <string name="message">Message</string>
+    <string name="favourite">Favorite</string>
+    <string name="favourite_on">Calls and texts always come through</string>
+    <string name="favourite_off">Texts wait for the digest</string>
+    <string name="edit">Edit</string>
+    <string name="share">Share</string>
+    <string name="gone">This contact isn’t there anymore.</string>
+    <string name="read_only">These details belong to another app, so they can’t be changed here.</string>
+    <string name="email">Email</string>
+    <string name="address">Address</string>
+    <string name="birthday">Birthday</string>
+    <string name="company">Company</string>
+    <string name="notes">Notes</string>
+    <string name="website">Website</string>
+
+    <string name="new_contact">New contact</string>
+    <string name="edit_contact">Edit contact</string>
+    <string name="name">Name</string>
+    <string name="number">Phone number</string>
+    <string name="numbers">Numbers</string>
+    <string name="emails">Email addresses</string>
+    <string name="more">More</string>
+    <string name="photo">Photo</string>
+    <string name="photo_choose">Choose a photo</string>
+    <string name="photo_remove">Remove photo</string>
+    <string name="kept_in">Kept in</string>
+    <string name="phone">This phone</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="delete_sure">Delete this contact?</string>
+    <string name="keep">Keep</string>
+    <string name="leave">Leave without saving?</string>
+    <string name="throw_away">Don’t save</string>
+    <string name="not_saved">Couldn’t save. Try again.</string>
+    <string name="mobile">Mobile</string>
+    <string name="home">Home</string>
+    <string name="work">Work</string>
+    <string name="other">Other</string>
+
+    <string name="move_title">Move contacts</string>
+    <string name="from_file">Bring in from a file</string>
+    <string name="from_file_text">A .vcf file, from another phone, iCloud or Google</string>
+    <string name="from_sim">Bring in from the SIM card</string>
+    <string name="to_file">Save all to a file</string>
+    <string name="to_file_text">One .vcf file with everyone, to keep or to take along</string>
+    <string name="looking">Reading…</string>
+    <plurals name="add_them">
+        <item quantity="one">Add %1$s contact?</item>
+        <item quantity="other">Add %1$s contacts?</item>
+    </plurals>
+    <string name="add_all">Add</string>
+    <string name="cancel">Cancel</string>
+    <string name="adding">Adding %1$s of %2$s</string>
+    <plurals name="added">
+        <item quantity="one">%1$s contact added.</item>
+        <item quantity="other">%1$s contacts added.</item>
+    </plurals>
+    <plurals name="known">
+        <item quantity="one">%1$s was here already.</item>
+        <item quantity="other">%1$s were here already.</item>
+    </plurals>
+    <plurals name="failed">
+        <item quantity="one">%1$s couldn’t be added.</item>
+        <item quantity="other">%1$s couldn’t be added.</item>
+    </plurals>
+    <plurals name="saved">
+        <item quantity="one">%1$s contact saved.</item>
+        <item quantity="other">%1$s contacts saved.</item>
+    </plurals>
+    <string name="nothing_found">There are no contacts in it.</string>
+    <string name="cant_read">Couldn’t read it.</string>
+    <string name="cant_save">Couldn’t save the file.</string>
+</resources>

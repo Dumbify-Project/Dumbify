@@ -1,0 +1,2 @@
+persist.dumbify.    u:object_r:dumbify_prop:s0 prefix
+sys.dumbify.        u:object_r:dumbify_prop:s0 prefix

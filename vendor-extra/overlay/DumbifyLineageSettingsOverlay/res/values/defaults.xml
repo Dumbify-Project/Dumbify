@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- LineageOS reports usage statistics to stats.lineageos.org unless told not to. -->
+    <bool name="def_stats_collection">false</bool>
+</resources>

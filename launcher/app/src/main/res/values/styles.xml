@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.Dumbify" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@drawable/window</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">always</item>
+    </style>
+    <style name="Theme.Dumbify.Over">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+</resources>
